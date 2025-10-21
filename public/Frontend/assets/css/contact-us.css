@@ -1,0 +1,33 @@
+
+.btn-danger {
+  background-color: #e90000 !important;
+  border-color: #e90000 !important;
+}
+
+.btn-danger:hover,
+.btn-danger:focus,
+.btn-danger:active {
+  background-color: #d00000 !important;
+  border-color: #d00000 !important;
+}
+
+.btn-outline-danger {
+  color: #e90000 !important;
+  border-color: #e90000 !important;
+}
+
+.btn-outline-danger:hover,
+.btn-outline-danger:focus,
+.btn-outline-danger:active {
+  background-color: #e90000 !important;
+  border-color: #e90000 !important;
+  color: #fff !important;
+}
+
+.text-danger {
+  color: #e90000 !important;
+}
+
+.bg-danger {
+  background-color: #e90000 !important;
+}
